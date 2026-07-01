@@ -1,9 +1,20 @@
 apiVersion: v1
 entries:
+  market-app:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-07-01T09:48:46.593302594+09:00"
+    description: Market Application Helm Chart for Kubernetes
+    digest: 695ede6340117495d0d6d7fee3404fab17bd3faa8e7f58cf17625e908ddb8413
+    name: market-app
+    type: application
+    urls:
+    - https://BIN-829.github.io/my-helm-chart/market-app-0.1.0.tgz
+    version: 0.1.0
   member-app:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-06-29T11:09:03.14729468+09:00"
+    created: "2026-07-01T09:48:46.593409988+09:00"
     description: fastapi member application
     digest: a1a584561c1989d4d4e3ac331b2378b63a9810552ab8b975810390b9ea8d7bd6
     name: member-app
@@ -11,4 +22,4 @@ entries:
     urls:
     - https://BIN-829.github.io/my-helm-chart/member-app-0.1.0.tgz
     version: 0.1.0
-generated: "2026-06-29T11:09:03.146833954+09:00"
+generated: "2026-07-01T09:48:46.593091733+09:00"
