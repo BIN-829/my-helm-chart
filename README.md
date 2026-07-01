@@ -1,0 +1,1 @@
+helm repo index docs/ --url https://BIN-829.github.io/my-helm-chart/
